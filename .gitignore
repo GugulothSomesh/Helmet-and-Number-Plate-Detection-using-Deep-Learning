@@ -1,0 +1,73 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights
+*.pt
+*.h5
+*.onnx
+
+# Databases
+*.db
+
+# Dataset folders
+train/
+test/
+valid/
+runs/
+results/
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.ipynb
+# Ignore videos and large media files
+*.mp4
+*.mov
+
+# Ignore outputs and results
+results/
+runs/
+uploads/
+
+# Ignore datasets
+train/
+test/
+valid/
+
+# Ignore models
+*.pt
+*.h5
+*.onnx
+# Datasets
+train/
+test/
+valid/
+
+# Results & outputs
+runs/
+results/
+uploads/
+
+# Models
+*.pt
+*.h5
+*.onnx
+
+# Databases
+*.db
+
+# Videos & media
+*.mp4
+*.mov
+
+# Notebooks
+*.ipynb
